@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Faro</title>
+    <style>
+        header {
+            text-align: center;
+            font-size: 30px;
+        }
+        /* Estilos adicionales para el video y audio si los necesitas */
+        video, audio {
+            display: block; /* Para que ocupen su propio espacio */
+            margin-top: 15px;
+            margin-bottom: 15px;
+            width: 80%; /* Ajusta el ancho según necesites */
+            max-width: 600px; /* Máximo ancho para que no se vea muy grande */
+        }
+        /* Estilos para la tabla */
+        table {
+            width: 80%;
+            margin: 20px auto; /* Centra la tabla */
+            border-collapse: collapse; /* Para que los bordes se vean mejor */
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2; /* Un color suave para los encabezados */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- PORTADA -->
+    <header>
+        <h1>El Faro</h1>
+        <!-- Asegúrate que el archivo de imagen se llame 1.png -->
+        <img src="3.png" alt="Logo" style="width:100px; height:auto;">
+    </header>
+
+ <!-- MENU -->
+ <nav>
+     <a href="#inicio">Inicio</a> |
+     <a href="#deporte">Deporte</a> |
+     <a href="#negocios">Negocios</a>
+ </nav>
+
+ <!-- NOTICIAS GENERALES -->
+ <section id="inicio">
+     <h2>Noticias Generales</h2>
+
+     <table>
+         <tr>
+             <th>Título</th>
+             <th>Categoría</th>
+             <th>Texto del artículo</th>
+         </tr>
+         <tr>
+             <td>Avances fuertes en inteligencia artificial</td>
+             <td>Tecnología</td>
+             <td>La inteligencia artificial continúa avanzando rápidamente y está siendo utilizada en distintas áreas para mejorar procesos y servicios.</td>
+         </tr>
+         <tr>
+             <td>Brecha salarial sigue siendo tema fuerte</td>
+             <td>Sociedad</td>
+             <td>La diferencia de ingresos entre hombres y mujeres sigue siendo un tema importante y genera debate en distintos países.</td>
+         </tr>
+         <tr>
+             <td>El cambio climático sigue avanzando</td>
+             <td>Medioambiente</td>
+             <td>El cambio climático continúa afectando al planeta con altas temperaturas, sequías y cambios en el entorno natural.</td>
+         </tr>
+     </table>
+
+    <!-- VIDEO -->
+    <h3>Video</h3>
+    <!-- Asegúrate que el archivo de video se llame 1.mp4 -->
+    <video autoplay controls loop>
+        <source src="1.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+
+    <!-- AUDIO -->
+    <h3>Audio</h3>
+    <!-- Asegúrate que el archivo de audio se llame 1.mp3 -->
+    <audio autoplay controls loop>
+        <source src="2.mp3" type="audio/mp3">
+        Tu navegador no soporta audio.
+    </audio>
+</section>
+
+<!-- DEPORTE -->
+<section id="deporte">
+    <h2>Noticias de Deporte</h2>
+
+    <table>
+        <tr>
+            <th>Título</th>
+            <th>Categoría</th>
+            <th>Texto del artículo</th>
+        </tr>
+        <tr>
+            <td>Chile destaca en patinaje artístico internacional</td>
+            <td>Deporte</td>
+            <td>Representantes chilenos obtuvieron buenos resultados en competencias internacionales de patinaje artístico.</td>
+        </tr>
+        <tr>
+            <td>La Selección Chilena busca clasificar al Mundial</td>
+            <td>Fútbol</td>
+            <td>La selección nacional continúa su preparación con el objetivo de clasificar al próximo Mundial.</td>
+        </tr>
+        <tr>
+            <td>Casos de dopaje sacuden el deporte internacional</td>
+            <td>Actualidad deportiva</td>
+            <td>Distintos casos de dopaje han generado preocupación y debate en competencias deportivas internacionales.</td>
+        </tr>
+    </table>
+</section>
+
+<!-- NEGOCIOS -->
+<section id="negocios">
+    <h2>Noticias de Negocios</h2>
+
+    <table>
+        <tr>
+            <th>Título</th>
+            <th>Categoría</th>
+            <th>Texto del artículo</th>
+        </tr>
+        <tr>
+            <td>Emprendimientos digitales siguen creciendo</td>
+            <td>Emprendimiento</td>
+            <td>Los emprendimientos digitales continúan creciendo gracias al uso de internet y nuevas plataformas de venta.</td>
+        </tr>
+        <tr>
+            <td>Negocios pequeños usan redes para vender más</td>
+            <td>Marketing</td>
+            <td>Muchos negocios pequeños utilizan redes sociales para mostrar sus productos y aumentar sus ventas.</td>
+        </tr>
+        <tr>
+            <td>Mujeres ganan terreno en tecnología y startups</td>
+            <td>Innovación</td>
+            <td>Cada vez más mujeres participan en el desarrollo de proyectos tecnológicos y nuevos emprendimientos.</td>
+        </tr>
+    </table>
+</section>
+
+<!-- PIE -->
+<footer>
+    <p>El Faro</p>
+</footer>
+
+</body>
+</html>
